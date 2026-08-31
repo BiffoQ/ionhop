@@ -1,0 +1,41 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "nmrlineshapeanalyser"
+version = "0.1.18"
+description = "ss-NMR peak deconvolution and lineshape analysis (legacy name for ionhop.lineshape)"
+readme = "README.md"
+requires-python = ">=3.10, <3.13"
+license = "MIT"
+
+authors = [
+    { name = "Abdulkadir Olatunbosun Biffo", email = "biffokadir13@gmail.com" }
+]
+
+keywords = ["ss-NMR", "peak deconvolution", "lineshape analysis"]
+
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Science/Research",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Scientific/Engineering :: Chemistry",
+    "Topic :: Scientific/Engineering :: Physics",
+    "Operating System :: OS Independent"
+]
+
+dependencies = ["ionhop>=0.1.0"]
+
+[project.urls]
+Homepage = "https://github.com/BiffoQ/ionhop"
+Documentation = "https://biffoq.github.io/ionhop/"
+Repository = "https://github.com/BiffoQ/ionhop.git"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/nmrlineshapeanalyser"]
+
+[tool.hatch.build.targets.sdist]
+only-include = ["src", "README.md"]

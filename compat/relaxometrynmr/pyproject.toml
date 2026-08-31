@@ -1,0 +1,41 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "relaxometrynmr"
+version = "0.0.8"
+description = "solid-state NMR relaxation data analysis: T1, T1_rho and T2 (legacy name for ionhop.relaxometry)"
+readme = "README.md"
+requires-python = ">=3.10, <3.13"
+license = "MIT"
+
+authors = [
+    { name = "Abdulkadir Olatunbosun Biffo", email = "biffokadir13@gmail.com" }
+]
+
+keywords = ["ss-NMR", "relaxometry", "T1", "T1_rho", "T2", "NMR", "solid-state NMR", "nmr"]
+
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Science/Research",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Scientific/Engineering :: Chemistry",
+    "Topic :: Scientific/Engineering :: Physics",
+    "Operating System :: OS Independent"
+]
+
+dependencies = ["ionhop>=0.1.0"]
+
+[project.urls]
+Homepage = "https://github.com/BiffoQ/ionhop"
+Documentation = "https://biffoq.github.io/ionhop/"
+Repository = "https://github.com/BiffoQ/ionhop.git"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/relaxometrynmr"]
+
+[tool.hatch.build.targets.sdist]
+only-include = ["src", "README.md"]

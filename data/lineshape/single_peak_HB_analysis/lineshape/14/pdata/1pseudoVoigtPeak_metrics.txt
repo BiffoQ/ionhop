@@ -1,0 +1,10 @@
+
+Peak 1 (Position: -26.49 ± 0.03):
+Amplitude: 0.946 ± 0.001
+Width (FWHM): 107.56 ± 0.12 ppm
+Width (FWHM): 50619.59 ± 55.56 Hz
+Eta: 1.00 ± 0.00
+Offset: -0.0084 ± 0.0002
+Total Area: 159.83 ± 0.63
+
+Peak 1 Percentage: 100.00%
