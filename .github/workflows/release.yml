@@ -53,3 +53,6 @@ jobs:
       - uses: pypa/gh-action-pypi-publish@release/v1
         with:
           packages-dir: dist
+          # The two compatibility packages are built on every tag but keep
+          # their version unless they change; PyPI refuses a repeat upload.
+          skip-existing: true

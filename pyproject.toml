@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "ionhop"
-version = "0.1.0"
+version = "0.1.1"
 description = "ss-NMR lineshape deconvolution and relaxation analysis (T1, T1_rho, T2)"
 readme = "README.md"
 requires-python = ">=3.10, <3.13"
@@ -73,6 +73,7 @@ docs = [
 
 [project.urls]
 Homepage = "https://github.com/BiffoQ/ionhop"
+"Web app" = "https://www.ionhop.com"
 Documentation = "https://biffoq.github.io/ionhop/"
 Repository = "https://github.com/BiffoQ/ionhop.git"
 changelog = "https://github.com/BiffoQ/ionhop/blob/main/CHANGELOG.md"
