@@ -11,6 +11,8 @@ previously separate tools into one install:
 Both modules are compatible with Bruker's NMR data; the lineshape module also accepts spectrum
 data saved as CSV.
 
+> Prefer not to install anything? IonHop also runs in the browser at [www.ionhop.com](https://www.ionhop.com): lineshapes, relaxation, quadrupolar and CSA tensors, and ion migration barriers.
+
 # Why ``ionhop``?
 
 ## Lineshape analysis (`ionhop.lineshape`)
